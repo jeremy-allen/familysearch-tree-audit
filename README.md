@@ -1,6 +1,8 @@
 # familysearch-tree-audit
 
-An [Agent Skill](https://agentskills.io/) for auditing, verifying, and cleaning up ancestral lines on [FamilySearch Family Tree](https://www.familysearch.org/) using primary records.
+An unofficial, community-built [Agent Skill](https://agentskills.io/) for auditing, verifying, and cleaning up ancestral lines on [FamilySearch Family Tree](https://www.familysearch.org/) using primary records.
+
+> **Disclaimer:** This project is independent and unofficial. It is not affiliated with, endorsed by, or supported by FamilySearch International. FamilySearch is a trademark of Intellectual Reserve, Inc. Users are responsible for following FamilySearch's Terms of Use and reviewing all edits made to the shared FamilySearch Family Tree.
 
 ## What this skill does
 

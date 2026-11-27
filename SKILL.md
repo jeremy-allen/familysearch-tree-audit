@@ -10,7 +10,7 @@ description: >-
 
 # FamilySearch Tree Audit and Genealogy Verification
 
-A disciplined workflow for auditing family lines on `www.familysearch.org`, verifying every claim against primary records, making only evidence-backed edits, and leaving clear first-person Collaborate notes.
+An unofficial, community-built workflow for auditing family lines on `www.familysearch.org`, verifying every claim against primary records, making only evidence-backed edits, and leaving clear first-person Collaborate notes. This skill is not affiliated with, endorsed by, or supported by FamilySearch International.
 
 For site-specific quirks, API workarounds, and common pitfalls across FamilySearch, Find a Grave, FamilyTreeDNA, WikiTree, and archive websites, read [references/site-gotchas.md](./references/site-gotchas.md).
 
