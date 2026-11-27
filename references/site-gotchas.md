@@ -10,9 +10,7 @@ Verified quirks, workarounds, and common pitfalls across FamilySearch, Find a Gr
 - **Multi-word full-text queries are ORed, not ANDed.** Searching `"John Smith" "Mary Jones"` returns hundreds of thousands of hits. Search a single quoted phrase and filter results programmatically in JavaScript.
 - **Full-text API `textDocument` excerpts are truncated.** A record can match a search while the excerpt omits the target name. Open the image's Full Text view to read the whole page.
 - **Avoid long multi-query loops in one tab.** Running 15+ full-text queries in one script can hit browser timeouts. Run 3–5 searches per call.
-- **Full-text `q.groupName` drops its filter after 300 results (3 pages of 100).** To read an entire film:
-  1. POST `{type:"film-data",args:{dgsNum:"<DGS>",state:{i:"1"},locale:"en"}}` to `/search/filmdatainfo/film-data` to get the image list.
-  2. GET each image's OCR text from `sg30p0.familysearch.org/service/records/volunteer/orchestration/sls/image/records/<ark>` using the session's Bearer token and an `FS-User-Agent-Chain` header (8 parallel requests read ~575 pages in ~40 seconds).
+- **Full-text `q.groupName` drops its filter after 300 results (3 pages of 100).** If a film search returns more than 300 hits, narrow the query by date range, place, or specific name variant, or browse the microfilm images directly in the FamilySearch image viewer.
 - **Locked images (FamilySearch Center / affiliate library only).** Some vital, probate, and land record films cannot be viewed from home. Record the film, DGS, and image number, and note that the image is locked.
 - **Find a Grave numeric memorial IDs on FamilySearch.** FamilySearch's Find a Grave Index pages do not always expose the numeric Find a Grave memorial ID in the indexed DOM table (only behind the external `View on findagrave.com` button). Record the FamilySearch ARK ID alongside any known Find a Grave memorial ID.
 - **Common indexing and filming errors to watch for:**
